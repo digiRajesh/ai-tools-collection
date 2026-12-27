@@ -49,6 +49,7 @@ A curated, actively maintained list of the best AI tools for productivity, devel
 * Synthesia – AI avatar videos
 * HeyGen – AI spokesperson videos
 * Luma AI – 3D & video generation
+* [LobbyClip](https://www.lobbyclip.com/) – Two-photo Hotel Lobby-style duo video generation for friends, couples and pets
 
 ## 🎵 Music Generation
 
